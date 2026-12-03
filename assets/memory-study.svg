@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 264" width="960" height="264" role="img" aria-labelledby="title desc">
+  <title id="title">Memory study, plate 02</title>
+  <desc id="desc">A letter initiates a shared experience. A sunset becomes a memory that can be recalled in a later encounter.</desc>
+  <defs>
+    <pattern id="draft-grid" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.8" fill="#E2DFD1" opacity=".21"/>
+    </pattern>
+    <clipPath id="sun"><circle cx="479" cy="115" r="34"/></clipPath>
+  </defs>
+  <path fill="#102E53" d="M0 0h960v264H0z"/>
+  <path fill="url(#draft-grid)" d="M0 0h960v264H0z"/>
+  <g fill="#F1EEE3" font-family="Georgia, serif">
+    <text x="38" y="41" font-size="25" font-style="italic">Memory study</text>
+    <text x="922" y="39" text-anchor="end" font-size="16" font-family="monospace">PL. 02</text>
+  </g>
+  <g fill="none" stroke="#E2DFD1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path opacity=".65" d="M38 56H922"/>
+    <g transform="rotate(-7 170 128)">
+      <path d="M119 103l51-33 51 33v57H119z M119 103l51 34 51-34 M119 160l39-30m63 30-39-30"/>
+      <path opacity=".7" d="M133 110V87h75v23m-64-11h39m-39 8h52"/>
+    </g>
+    <path stroke-dasharray="2 6" d="M249 129h132m194 0h122"/>
+    <path d="m375 125 7 4-7 4m316-8 7 4-7 4"/>
+    <circle cx="479" cy="115" r="34"/>
+    <g clip-path="url(#sun)" stroke-width="1" opacity=".8">
+      <path d="M425 121h105m-105 3h105m-105 3h105m-105 3h105m-105 3h105m-105 3h105m-105 3h105m-105 3h105m-105 3h105"/>
+    </g>
+    <path d="M417 121h124m-106 31c20-5 32-5 45 0s26 4 43 0m-78 8c11-3 21-3 35 0s21 3 33 0"/>
+    <g transform="rotate(-8 786 126)">
+      <path opacity=".4" d="M752 80h80v66h-80z"/>
+      <path fill="#102E53" opacity=".8" d="M744 88h80v66h-80z"/>
+      <path fill="#102E53" d="M736 96h80v68h-80z"/>
+      <path d="M745 105h62v45h-62z"/>
+      <path d="M749 134h54m-39-1a12 12 0 0 1 24 0m-26 5h28m-22 3h15"/>
+    </g>
+  </g>
+  <g text-anchor="middle" font-family="Georgia, serif" font-size="27" fill="#F1EEE3">
+    <text x="171" y="216">Invitation</text>
+    <text x="479" y="216">Encounter</text>
+    <text x="783" y="216">Recollection</text>
+  </g>
+</svg>

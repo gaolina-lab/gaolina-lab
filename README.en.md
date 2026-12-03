@@ -1,60 +1,42 @@
-![GoreeNa Open Lab · An Atlas of Human Sensibility. Two overlapping blue ink impressions on a cotton ground.](assets/cover.jpg)
+![GoreeNa Open Lab · An Atlas of Human Sensibility · 人类感知图谱](assets/atlas-cover.jpg)
 
-[中文](README.md) · **English**　 /　 [Project index](PROJECTS.md) · [Portfolio](https://goreena-portfolio.loulan001.chatgpt.site/)
+# Building AI that understands what makes us human.
 
-# Hi, I’m GoreeNa.
+Memory · Taste · Relationships · Perception
 
-I came to AI product building through architecture. I design experiences and do independent research. The question that drew me to architecture was how people meet in a space. These days I also think about how a person and an AI character get to know each other. Memory, taste and relationships keep finding their way into my work.
+I’m GoreeNa, an AI product builder, experience designer and independent researcher. I make tools, characters and stories to explore how we notice, remember and relate.
 
-## Current explorations
+[Portfolio ↗](https://goreena-portfolio.loulan001.chatgpt.site/en/)　 [Project index ↗](PROJECTS.md)　 **EN** / [中文](README.md)
 
-When a character brings up “that sunset we watched,” what makes it feel like a shared memory? When someone saves ten images they love, what can those choices tell them about their next design? I explore the first question through companion prototypes and the second through tools for articulating taste.
+## 01 — Research Agenda
 
-## Featured projects
+**Four questions I keep returning to.**
 
-There are three ways into OMI’s seaside town. You can open a letter, overhear a picnic conversation, or turn the pages of a picture book.
+<table>
+<tr><td width="450" valign="top"><sub>01</sub><br><strong><a href="PROJECTS.md#ex-01">Memory &amp; Relationship</a></strong><br>When should AI remember a shared experience?</td><td width="450" valign="top"><sub>02</sub><br><strong><a href="PROJECTS.md#ag-01">Taste &amp; Perception</a></strong><br>What do we want to keep from an image we love?</td></tr>
+<tr><td width="450" valign="top"><sub>03</sub><br><strong><a href="PROJECTS.md#ex-02">Agent-native Systems</a></strong><br>At a table of agents, who takes the next turn?</td><td width="450" valign="top"><sub>04</sub><br><strong><a href="PROJECTS.md#ex-05">Human Experience</a></strong><br>Can a single gesture tell the story of a change of mind?</td></tr>
+</table>
 
-### 100 Little Things
+## 02 — Selected Experiments
 
-OMI has never seen your world. A letter arrives asking for a small favor. You can watch a sunset on its behalf, bring back what you saw, receive a gift and decide whether OMI should remember the day. I redesigned that sequence as a personal, playable prototype.
+<table width="100%">
+<tr><td width="132"><a href="PROJECTS.md#ag-01"><img src="assets/taste-specimen.jpg" width="132" alt="Blue ink fan specimen"></a></td><td><sub>AG-01 / LOCAL PROTOTYPE v0.2</sub><br><strong>Taste Translator</strong><br>Choose the spacing, colours and composition worth carrying into the next design.<br><a href="PROJECTS.md#ag-01">Read the study ↗</a></td></tr>
+<tr><td width="132"><a href="https://goreena-portfolio.loulan001.chatgpt.site/play/100-little-things/"><img src="assets/little-things.jpg" width="132" alt="Flowers from the OMI team’s picture book"></a></td><td><sub>EX-01 / PLAYABLE</sub><br><strong>100 Little Things</strong><br>Bring OMI a glimpse of your world. After the gift, choose whether it may keep the memory.<br><a href="https://goreena-portfolio.loulan001.chatgpt.site/play/100-little-things/">Open a letter ↗</a></td></tr>
+<tr><td width="132"><a href="https://goreena-portfolio.loulan001.chatgpt.site/play/tea-party/"><img src="assets/tea-turns.svg" width="132" alt="Three characters taking turns in conversation"></a></td><td><sub>EX-02 / RECORDED DEMO</sub><br><strong>Tea Party</strong><br>Three characters share a picnic. Listen for who opens a topic and who changes it.<br><a href="https://goreena-portfolio.loulan001.chatgpt.site/play/tea-party/">Watch the six replays ↗</a></td></tr>
+</table>
 
-**Playable prototype** · [Open a letter](https://goreena-portfolio.loulan001.chatgpt.site/play/100-little-things/)
+## 03 — The Workbench
 
-### Tea Party
+<table>
+<tr><td width="620"><a href="https://goreena-portfolio.loulan001.chatgpt.site/lab/#taste-agent">Personal Taste Agent</a></td><td align="right" width="260">Exploration</td></tr>
+<tr><td width="620"><a href="https://goreena-portfolio.loulan001.chatgpt.site/lab/#reading-agent">AI Reading Agent</a></td><td align="right" width="260">Exploration</td></tr>
+<tr><td width="620"><a href="https://goreena-portfolio.loulan001.chatgpt.site/lab/#interactive-narrative">Agent-led Interactive Narrative</a></td><td align="right" width="260">Research direction</td></tr>
+<tr><td width="620"><a href="PROJECTS.md#sk-01">GoreeNa Art Director</a></td><td align="right" width="260">Workflow</td></tr>
+<tr><td width="620"><a href="PROJECTS.md#ap-01">Freedom Planet</a></td><td align="right" width="260">Concept</td></tr>
+</table>
 
-OMI, a capybara and a puppy settle down for a picnic. Pick one of six recorded conversations and follow who starts a topic, who picks it up, and when someone else joins in. Each session comes from my multi-character conversation prototype.
+**Experimental archive**　<a href="https://goreena-portfolio.loulan001.chatgpt.site/garden/en/">The Garden</a> · <a href="PROJECTS.md#ex-05">Plato’s Cave</a> · <a href="PROJECTS.md#ap-02">Financial Freedom Simulator</a> · <a href="https://goreena-portfolio.loulan001.chatgpt.site/play/town-stories/">Omi’s Life</a>
 
-**Recorded demo** · [Listen in on the picnic](https://goreena-portfolio.loulan001.chatgpt.site/play/tea-party/)
+<a href="PROJECTS.md#note-memory"><picture><source media="(max-width: 600px)" srcset="assets/notes-en-small.svg"><img src="assets/notes-en.svg" alt="04 — Field Notes · When does an encounter become a memory?"></picture></a>
 
-### Town Life · Omi’s Life
-
-Read it chapter by chapter, or start with an illustration that catches your eye. The OMI project team created the original picture book. I adapted its words and illustrations into a swipeable album of 82 story cards across 12 chapters.
-
-**Interactive storybook** · [Turn the first page](https://goreena-portfolio.loulan001.chatgpt.site/play/town-stories/)
-
-## AI Agents
-
-- **Taste Translator** explores how to put “I like this image” into words precise enough to guide the next design decision. In exploration. [Project notes](https://goreena-portfolio.loulan001.chatgpt.site/lab/#taste-agent)
-- **AI Reading Assistant** explores what remains after finishing a text and how it might connect to the next thing you read. In exploration. [Project notes](https://goreena-portfolio.loulan001.chatgpt.site/lab/#reading-agent)
-
-## Agent Skills
-
-**GoreeNa Art Director** is my workflow for making and revisiting art-direction decisions when designing with AI. The public entry is a description of the workflow.
-
-## Experience Lab
-
-![The memory sequence in 100 Little Things. Receive an invitation, bring back an experience and recall it in a later encounter.](assets/memory-study.svg)
-
-In *100 Little Things*, the question about memory comes after the gift. Bringing back something you saw is one decision. Letting OMI keep that experience is another. The order matters when the character mentions that day again. [Read the OMI case study](https://goreena-portfolio.loulan001.chatgpt.site/work/omi/)
-
-## Indie Apps
-
-**Freedom Planet** takes an abstract question about financial freedom and puts it inside an interactive world to explore. The public entry describes the concept.
-
-## Philosophy
-
-I like to start with the moment someone might linger. In a building, it could be a chair beside a window. In an AI product, it could be the pause after a character asks a question. I build that moment first. It helps me decide what the system actually needs to do. [Read about my product practice](https://goreena-portfolio.loulan001.chatgpt.site/method/)
-
-## Connect
-
-My [portfolio](https://goreena-portfolio.loulan001.chatgpt.site/) has the context, credits and design process behind the work. The [project index](PROJECTS.md) lists every entry in this lab.
+[Read the field note ↗](PROJECTS.md#note-memory) · [More product notes ↗](https://goreena-portfolio.loulan001.chatgpt.site/method/)
